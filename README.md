@@ -48,20 +48,22 @@ Automate and validate the following user journey:
 - WebDriverWait + Expected Conditions (explicit synchronization)
 
 ## Project Structure
+
+```
 swbc_amazon_test/
 ├── pages/
-│   ├── init.py
-│   ├── home_page.py          # Amazon homepage — URL, search box, search actions
+│   ├── __init__.py
+│   ├── home_page.py           # Amazon homepage — URL, search box, search actions
 │   ├── search_results_page.py # Search results — locating and clicking the third result
-│   ├── product_page.py       # Product page — Add to Cart, navigate to cart
-│   └── cart_page.py          # Cart page — price reading and verification
+│   ├── product_page.py        # Product page — Add to Cart, navigate to cart
+│   └── cart_page.py           # Cart page — price reading and verification
 ├── tests/
-│   ├── init.py
-│   └── test_amazon.py        # Main test case — full end-to-end flow
-├── conftest.py               # Browser fixture — Chrome and Firefox setup, parallel config
-├── pytest.ini                # Pytest configuration — verbose output, 2 parallel workers
+│   ├── __init__.py
+│   └── test_amazon.py         # Main test case — full end-to-end flow
+├── conftest.py                # Browser fixture — Chrome and Firefox setup, parallel config
+├── pytest.ini                 # Pytest configuration — verbose output, 2 parallel workers
 └── README.md
-
+```
 ## How to Run
 
 **Prerequisites:**
